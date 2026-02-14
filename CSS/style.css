@@ -1,0 +1,21 @@
+.red,.green,.yellow,.orange,.blue{
+    height: 100px;
+    text-align: center;
+    font-size: 5vh;
+    color: whitesmoke;
+}
+.red{
+    background-color: #c7000e;
+}
+.green{
+    background-color: #1ab834;
+}
+.blue{
+    background-color: rgba(8,113,254,0.75);
+}
+.yellow{
+    background-color: rgba(239,208,54,0.95);
+}
+.orange{
+    background-color: darkorange;
+}
